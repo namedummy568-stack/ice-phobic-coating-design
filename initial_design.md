@@ -1,1 +1,1 @@
-Initial concepts for ice-phobic surface. Focus on material properties and surface topography.
+Initial concepts for ice-phobic surface. Focus on material properties and surface topography. Added section on superhydrophobic structures and their potential for ice shedding. Investigating contact angle hysteresis and roll-off angles for optimal performance.
